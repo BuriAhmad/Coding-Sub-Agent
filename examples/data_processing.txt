@@ -1,0 +1,14 @@
+Generate a CSV file with 100 rows of synthetic employee data with the following columns:
+- employee_id (sequential, starting from 1001)
+- name (realistic first and last names)
+- department (randomly chosen from: Engineering, Marketing, Sales, HR, Finance)
+- salary (realistic range based on department)
+- start_date (random dates between 2018-01-01 and 2024-12-31)
+
+Then analyze the data:
+1. Average salary by department
+2. Employee count by department
+3. Salary distribution statistics (min, max, median, std dev)
+4. Identify the highest and lowest paid employees
+
+Save the CSV and a summary report to the outputs folder.

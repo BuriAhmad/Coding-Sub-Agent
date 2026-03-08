@@ -1,0 +1,8 @@
+A call center receives an average of 40 calls per hour. Each customer service agent can handle one call at a time, and the average call duration is 8 minutes.
+
+Using queuing theory (M/M/c model), determine:
+1. The minimum number of agents needed to keep average wait time under 2 minutes
+2. The probability that a caller has to wait (Erlang C formula)
+3. Average queue length and system utilization at the optimal staffing level
+
+Assume Poisson arrivals and exponential service times.

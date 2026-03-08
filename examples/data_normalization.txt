@@ -1,0 +1,5 @@
+Apply min-max normalization to the following dataset, scaling all values to the range [0, 1]:
+
+[5, 2, 1, 7, 10, 5, 12, 12, 32, 56, 32]
+
+Show the original values alongside their normalized equivalents. Also compute the z-score normalization (standardization) for comparison. Save both results.

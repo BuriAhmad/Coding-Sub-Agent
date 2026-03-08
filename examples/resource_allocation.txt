@@ -1,0 +1,14 @@
+A delivery company has 3 trucks with the following capacities (in kg): [1000, 1500, 1200].
+
+There are 10 packages to deliver with the following weights (in kg):
+[200, 350, 120, 450, 280, 180, 500, 150, 320, 400]
+
+Each package also has a priority value (higher is more important):
+[8, 5, 3, 9, 7, 2, 10, 4, 6, 1]
+
+Find an allocation that:
+1. Maximizes the total priority of delivered packages
+2. Does not exceed any truck's capacity
+3. Distributes the load reasonably across trucks
+
+Use a greedy algorithm or simple optimization approach. Report which packages go on which truck, total weight per truck, and total priority score achieved.

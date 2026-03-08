@@ -1,0 +1,5 @@
+Compute the mean, median, standard deviation, variance, and quartiles (Q1, Q3, IQR) for the following dataset:
+
+[23, 45, 12, 67, 34, 89, 56, 78, 11, 43, 65, 32, 90, 21, 54]
+
+Also determine if any values are outliers using the 1.5*IQR rule. Save a summary report to the outputs folder.
