@@ -1,0 +1,121 @@
+[
+  {
+    "name": "write_code",
+    "description": "Write code to a file. Use this when you need to create a script to solve a task. This will create or overwrite the file at the specified path.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "filepath": {
+          "type": "string",
+          "description": "Absolute path where code should be saved (e.g., /workspace/scripts/processor.py). Must be within /workspace/ directory."
+        },
+        "code_content": {
+          "type": "string",
+          "description": "The complete code to write to the file. Include all necessary imports and logic."
+        },
+        "description": {
+          "type": "string",
+          "description": "Brief description of what this code does (optional but recommended)"
+        }
+      },
+      "required": ["filepath", "code_content"]
+    }
+  },
+  {
+    "name": "execute_code",
+    "description": "Execute a code file and capture its output (stdout, stderr, exit code). Use this after writing code to run it and see results.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "filepath": {
+          "type": "string",
+          "description": "Absolute path to the code file to execute"
+        },
+        "language": {
+          "type": "string",
+          "enum": ["python", "bash", "node", "javascript"],
+          "description": "Programming language/interpreter to use. Default: python"
+        },
+        "timeout": {
+          "type": "integer",
+          "description": "Maximum execution time in seconds. Default: 30, Max: 60",
+          "default": 30,
+          "minimum": 1,
+          "maximum": 60
+        },
+        "working_directory": {
+          "type": "string",
+          "description": "Working directory for execution. Default: /workspace/",
+          "default": "/workspace/"
+        }
+      },
+      "required": ["filepath"]
+    }
+  },
+  {
+    "name": "read_file",
+    "description": "Read and return the contents of a file. Use this to check outputs, verify file contents, or read data files.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "filepath": {
+          "type": "string",
+          "description": "Absolute path to the file to read"
+        },
+        "max_lines": {
+          "type": "integer",
+          "description": "Maximum number of lines to return (optional, for large files)",
+          "default": null
+        }
+      },
+      "required": ["filepath"]
+    }
+  },
+  {
+    "name": "list_directory",
+    "description": "List files and directories at a given path. Use this to see what files exist in a directory.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "directory_path": {
+          "type": "string",
+          "description": "Absolute path to directory to list. Default: /workspace/"
+        },
+        "show_hidden": {
+          "type": "boolean",
+          "description": "Whether to show hidden files (starting with .). Default: false",
+          "default": false
+        }
+      },
+      "required": ["directory_path"]
+    }
+  },
+  {
+    "name": "save_output",
+    "description": "Save text output or results to a file. Use this for storing execution results, summaries, processed data, or any text content that needs to be saved.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "filepath": {
+          "type": "string",
+          "description": "Absolute path where to save the output. Must be within /workspace/"
+        },
+        "content": {
+          "type": "string",
+          "description": "Content to save to the file"
+        },
+        "description": {
+          "type": "string",
+          "description": "Brief description of what this file contains (optional)"
+        },
+        "mode": {
+          "type": "string",
+          "enum": ["write", "append"],
+          "description": "Write mode: 'write' (overwrite) or 'append'. Default: write",
+          "default": "write"
+        }
+      },
+      "required": ["filepath", "content"]
+    }
+  }
+]
