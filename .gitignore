@@ -36,7 +36,7 @@ ENV/
 *.swo
 *~
 
-# Workspace (may want to keep for development)
+# Workspace (runtime artifacts — keep directory structure only)
 workspace/scripts/*
 workspace/outputs/*
 workspace/logs/*
