@@ -1,4 +1,8 @@
-"""Configuration management for the Coding Agent."""
+"""Centralized configuration for the Coding Sub-Agent.
+
+Loads settings from environment variables (via .env file) and validates
+them on import. All paths, timeouts, and LLM parameters are defined here.
+"""
 
 import os
 from pathlib import Path
@@ -31,7 +35,7 @@ DEFAULT_TIMEOUT: int = int(os.getenv("DEFAULT_TIMEOUT", "30"))
 MAX_TIMEOUT: int = int(os.getenv("MAX_TIMEOUT", "60"))
 
 # LangChain/LLM settings
-MODEL_NAME: str = os.getenv("MODEL_NAME", "gemini-1.5-pro")
+MODEL_NAME: str = os.getenv("MODEL_NAME", "gemini-2.0-flash")
 TEMPERATURE: float = float(os.getenv("TEMPERATURE", "0.1"))
 MAX_TOKENS: int = int(os.getenv("MAX_TOKENS", "4096"))
 

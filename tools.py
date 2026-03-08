@@ -1,4 +1,9 @@
-"""Tool implementations for the Coding Agent."""
+"""Sandboxed tool implementations for the Coding Sub-Agent.
+
+Each tool is a LangChain StructuredTool backed by a Pydantic input schema.
+All file operations are validated against the workspace directory, and code
+execution is timeout-enforced via subprocess.
+"""
 
 import os
 import subprocess

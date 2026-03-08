@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Clean wrapper for the Coding Agent that suppresses library warnings."""
+"""Clean entry point that suppresses third-party library warnings.
+
+Use this instead of agent.py directly for cleaner terminal output.
+"""
 
 import warnings
 import os

@@ -6,7 +6,7 @@ from pathlib import Path
 
 def check_setup():
     """Verify project setup."""
-    print("🔍 Verifying Coding Agent Setup...\n")
+    print("🔍 Verifying Coding Sub-Agent Setup...\n")
     
     errors = []
     warnings = []

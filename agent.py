@@ -1,4 +1,10 @@
-"""Main agent implementation for the Coding Agent."""
+"""Main agent orchestration for the Coding Sub-Agent.
+
+Provides the CodingAgent class that wires up a LangChain AgentExecutor
+with Google Gemini and five sandboxed tools (write_code, execute_code,
+read_file, list_directory, save_output). Supports interactive CLI,
+single-task, and programmatic usage.
+"""
 
 import sys
 import argparse
@@ -46,7 +52,6 @@ class CodingAgent:
             google_api_key=config.GEMINI_API_KEY,
             temperature=config.TEMPERATURE,
             max_tokens=config.MAX_TOKENS,
-            convert_system_message_to_human=True
         )
         
         if self.verbose:
